@@ -1,0 +1,162 @@
+{
+ "name": "Akshram Educare",
+ "short_name": "Akshram Educare",
+ "tagline": "School Affiliation & Education Consultancy",
+ "about_short": "Akshram Educare helps schools across India obtain and maintain CBSE and CISCE (ICSE / ISC) affiliation — from land and document readiness to SARAS online application, inspection preparation and compliance.",
+ "phone": "+91 98765 43210",
+ "whatsapp": "+91 98765 43210",
+ "email": "info@akshrameducare.in",
+ "address": "2nd Floor, Corporate Tower, Hazratganj",
+ "city": "Lucknow",
+ "state": "Uttar Pradesh",
+ "pincode": "226001",
+ "timings": "Mon – Sat, 10:00 AM – 7:00 PM",
+ "map_query": "Hazratganj Lucknow",
+ "facebook": "https://facebook.com/",
+ "instagram": "https://www.instagram.com/akshram_educare/",
+ "youtube": "https://youtube.com/",
+ "linkedin": "https://linkedin.com/",
+ "established": "2014",
+ "stat_schools": "250",
+ "stat_success": "98",
+ "stat_states": "18",
+ "stat_years": "12",
+ "hero_title": "Your school's *affiliation,* handled end-to-end.",
+ "hero_sub": "From land documents and State NOC to the SARAS application and inspection day — our experts guide your school through every step of CBSE and CISCE affiliation.",
+ "vision": "To make quality, recognised schooling accessible in every corner of India by simplifying the affiliation journey for school founders.",
+ "mission": "To give every school management honest guidance, complete documentation support and inspection-ready systems — so they can focus on building a great school.",
+ "story": "Akshram Educare was founded by Akash Sharma to give school managements one accountable partner for affiliation — someone who stays with the file from the first land document to the day the affiliation letter arrives.\n\nWe saw school founders lose months — sometimes years — to incomplete documents, rejected applications and unprepared inspections. Today we work with trusts and societies as a single point of contact for affiliation, upgradation and ongoing compliance.",
+ "boards": [
+  "CBSE",
+  "CISCE · ICSE",
+  "CISCE · ISC",
+  "State Board NOC",
+  "SARAS Portal",
+  "Upgradation",
+  "Extension of Affiliation",
+  "Mandatory Disclosure",
+  "Fire & Building Safety",
+  "RTE Recognition"
+ ],
+ "process": [
+  [
+   "bi-chat-square-text",
+   "Free consultation",
+   "We understand your trust/society, location, land and the board & level you are targeting."
+  ],
+  [
+   "bi-geo-alt",
+   "Feasibility & land audit",
+   "Land records, building plan, area norms and locality checks against the applicable bye-laws."
+  ],
+  [
+   "bi-folder-check",
+   "Documentation",
+   "Society / trust registration, State NOC / essentiality, safety & sanitation certificates, staff and fee documents."
+  ],
+  [
+   "bi-laptop",
+   "Online application",
+   "Accurate filing on the board portal (SARAS for CBSE / CISCE portal), fee payment and query handling."
+  ],
+  [
+   "bi-clipboard2-check",
+   "Inspection readiness",
+   "Mock inspection, labs & library set-up, records, display boards and staff briefing before the committee visit."
+  ],
+  [
+   "bi-award",
+   "Affiliation granted",
+   "Post-affiliation compliance: mandatory public disclosure, OASIS updates, renewals and upgradation."
+  ]
+ ],
+ "why": [
+  [
+   "bi-person-badge",
+   "Ex-principals & compliance experts",
+   "Guidance from people who have sat on both sides of the inspection table."
+  ],
+  [
+   "bi-file-earmark-lock",
+   "Document-first approach",
+   "We audit every document before filing, which reduces queries and rejections."
+  ],
+  [
+   "bi-graph-up-arrow",
+   "Transparent tracking",
+   "A single point of contact and regular status updates at every stage."
+  ],
+  [
+   "bi-geo",
+   "Pan-India presence",
+   "Experience with State Education Departments across multiple states."
+  ]
+ ],
+ "readiness": [
+  [
+   "Registered society / trust / Section 8 company running the school",
+   15
+  ],
+  [
+   "Land in the name of the society / trust (owned or registered lease)",
+   15
+  ],
+  [
+   "State Govt. NOC / essentiality certificate (or applied)",
+   15
+  ],
+  [
+   "Approved building plan & building safety certificate",
+   10
+  ],
+  [
+   "Valid fire safety certificate",
+   10
+  ],
+  [
+   "Water, health & sanitation certificates",
+   5
+  ],
+  [
+   "Qualified principal & teaching staff as per norms",
+   10
+  ],
+  [
+   "Labs, library, sports & ICT facilities in place",
+   10
+  ],
+  [
+   "Fee structure, SMC & PTA documentation",
+   5
+  ],
+  [
+   "School website with mandatory public disclosure",
+   5
+  ]
+ ],
+ "hero_words": [
+  "CBSE affiliation",
+  "CISCE affiliation",
+  "Upgradation",
+  "State NOC",
+  "Inspection readiness"
+ ],
+ "hero_pill": "Now guiding schools for the next affiliation session",
+ "hero_image": "assets/img/campus1.jpg",
+ "chip1_label": "Provisional affiliation",
+ "chip1_value": "Granted · Sr. Secondary",
+ "tracker_title": "Application tracker",
+ "tracker": [
+  "Documents verified",
+  "Application filed",
+  "Inspection done",
+  "Affiliation letter"
+ ],
+ "why_image1": "assets/img/class2.jpg",
+ "why_image2": "assets/img/seminar.jpg",
+ "about_image1": "assets/img/team.jpg",
+ "about_image2": "assets/img/campus2.jpg",
+ "founder_name": "Akash Sharma",
+ "founder_role": "Founder, Akshram Educare",
+ "founder_message": "Every school that comes to us is somebody's life's work. I started Akshram Educare so that a founder never has to guess what the board expects — we check every document ourselves, prepare the campus for inspection, and stay with you until the affiliation letter is in your hands."
+}

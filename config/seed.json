@@ -1,0 +1,240 @@
+{
+ "services": [
+  {
+   "title": "CBSE New Affiliation",
+   "slug": "cbse-new-affiliation",
+   "board": "CBSE",
+   "icon": "bi-patch-check",
+   "timeline": "6–9 months",
+   "image": "assets/img/campus1.jpg",
+   "summary": "Complete support for provisional affiliation of a new school with CBSE — Middle, Secondary or Senior Secondary level.",
+   "details": "We take ownership of the entire affiliation journey: eligibility check against the CBSE Affiliation Bye-Laws, preparation and verification of every document, filing on the SARAS portal, responding to queries and getting your school inspection-ready.\n\nYou get one dedicated consultant, a document checklist tracker and a clear timeline from day one.",
+   "deliverables": "Eligibility & land audit\nComplete document file\nSARAS online application\nQuery & deficiency responses\nMock inspection & staff briefing\nPost-affiliation compliance kit",
+   "sort_order": 0,
+   "is_active": 1
+  },
+  {
+   "title": "CBSE Upgradation",
+   "slug": "cbse-upgradation",
+   "board": "CBSE",
+   "icon": "bi-arrow-up-circle",
+   "timeline": "4–6 months",
+   "image": "assets/img/class2.jpg",
+   "summary": "Upgrade from Middle to Secondary, or Secondary to Senior Secondary, including new streams and subjects.",
+   "details": "Upgradation needs additional labs, qualified PGTs, infrastructure and updated certificates. We map the gaps, help you close them and file the upgradation application correctly.",
+   "deliverables": "Gap analysis report\nLab & infrastructure checklist\nStaff qualification audit\nUpgradation application filing\nInspection preparation",
+   "sort_order": 1,
+   "is_active": 1
+  },
+  {
+   "title": "CISCE (ICSE / ISC) Affiliation",
+   "slug": "cisce-affiliation",
+   "board": "CISCE",
+   "icon": "bi-mortarboard",
+   "timeline": "8–12 months",
+   "image": "assets/img/library2.jpg",
+   "summary": "End-to-end guidance for affiliation with the Council for the Indian School Certificate Examinations.",
+   "details": "CISCE has its own application stages, documentation and inspection approach. We prepare your proposal, documents and school systems to match the Council's requirements and support you through every visit.",
+   "deliverables": "Proposal & documentation\nInfrastructure readiness review\nApplication support\nInspection preparation\nICSE / ISC curriculum onboarding",
+   "sort_order": 2,
+   "is_active": 1
+  },
+  {
+   "title": "State NOC / Essentiality Certificate",
+   "slug": "state-noc",
+   "board": "State",
+   "icon": "bi-building-check",
+   "timeline": "2–4 months",
+   "image": "assets/img/campus2.jpg",
+   "summary": "Obtain the State Government No Objection Certificate / essentiality certificate required before board affiliation.",
+   "details": "We prepare the NOC file as per your state's process, coordinate document requirements and follow up until the certificate is issued.",
+   "deliverables": "State-specific document list\nApplication preparation\nDepartment follow-ups\nCompliance advisory",
+   "sort_order": 3,
+   "is_active": 1
+  },
+  {
+   "title": "Extension of Affiliation",
+   "slug": "extension-of-affiliation",
+   "board": "CBSE",
+   "icon": "bi-arrow-repeat",
+   "timeline": "2–3 months",
+   "image": "assets/img/students1.jpg",
+   "summary": "Timely renewal / extension of provisional or regular affiliation with updated certificates and disclosures.",
+   "details": "Missing an extension deadline can put your affiliation at risk. We track your dates, refresh all certificates and file the extension on time.",
+   "deliverables": "Deadline tracking\nCertificate renewals\nExtension application\nDisclosure updates",
+   "sort_order": 4,
+   "is_active": 1
+  },
+  {
+   "title": "Inspection Readiness Audit",
+   "slug": "inspection-readiness",
+   "board": "All",
+   "icon": "bi-clipboard2-check",
+   "timeline": "2–4 weeks",
+   "image": "assets/img/lab1.jpg",
+   "summary": "A full mock inspection of your campus, records and staff — before the board's committee arrives.",
+   "details": "Our experienced auditors walk through your school exactly as an inspection committee would, and give you a prioritised action list with photos and checklists.",
+   "deliverables": "On-site mock inspection\nRecords & registers review\nLab / library / safety check\nPrioritised action report",
+   "sort_order": 5,
+   "is_active": 1
+  },
+  {
+   "title": "Compliance & Mandatory Disclosure",
+   "slug": "compliance",
+   "board": "All",
+   "icon": "bi-shield-check",
+   "timeline": "Ongoing",
+   "image": "assets/img/seminar.jpg",
+   "summary": "Annual compliance management: mandatory public disclosure, OASIS updates, safety certificates and fee regulation records.",
+   "details": "Stay compliant all year with our retainer: we maintain your disclosures and certificates and alert you before anything expires.",
+   "deliverables": "Mandatory public disclosure page\nOASIS / portal updates\nCertificate expiry alerts\nAnnual compliance review",
+   "sort_order": 6,
+   "is_active": 1
+  },
+  {
+   "title": "School Set-up Consulting",
+   "slug": "school-setup",
+   "board": "All",
+   "icon": "bi-bricks",
+   "timeline": "Project based",
+   "image": "assets/img/class3.jpg",
+   "summary": "Starting a new school? Society formation, land selection, building design inputs, staffing and launch planning.",
+   "details": "For first-time founders we provide a complete roadmap — from forming the trust and choosing land to recruiting the principal and planning the first admissions season.",
+   "deliverables": "Trust / society formation guidance\nLand & building advisory\nStaffing & recruitment plan\nLaunch & admissions plan",
+   "sort_order": 7,
+   "is_active": 1
+  }
+ ],
+ "testimonials": [
+  {
+   "name": "Mr. Rajendra Prasad Singh",
+   "role": "Chairman",
+   "school": "Shanti Niketan Public School, Ayodhya",
+   "message": "We had tried twice on our own. Akshram Educare found the gaps in our land papers within the first week and our CBSE affiliation was granted on the first application.",
+   "rating": 5,
+   "photo": "assets/img/face-m1.jpg",
+   "is_active": 1
+  },
+  {
+   "name": "Mrs. Sunita Agarwal",
+   "role": "Principal",
+   "school": "Bright Future Academy, Kanpur",
+   "message": "The mock inspection was an eye-opener. Their checklist was so thorough that the actual inspection went smoothly. Very professional team.",
+   "rating": 5,
+   "photo": "assets/img/face-f3.jpg",
+   "is_active": 1
+  },
+  {
+   "name": "Mr. Imran Khan",
+   "role": "Secretary, Educational Society",
+   "school": "Al-Noor Senior Secondary School, Bareilly",
+   "message": "Upgradation to Senior Secondary with Science stream was handled from start to finish. They kept us updated at every stage.",
+   "rating": 5,
+   "photo": "assets/img/face-m3.jpg",
+   "is_active": 1
+  },
+  {
+   "name": "Dr. Kavita Sharma",
+   "role": "Director",
+   "school": "Green Meadows School, Dehradun",
+   "message": "For our ICSE affiliation they understood the Council's expectations very well. Clear timelines and honest advice.",
+   "rating": 4,
+   "photo": "assets/img/face-f6.jpg",
+   "is_active": 1
+  }
+ ],
+ "updates": [
+  {
+   "title": "CBSE affiliation applications — upcoming session window",
+   "category": "CBSE",
+   "publish_date": "@-3",
+   "summary": "Schools planning affiliation or upgradation for the next session should keep documents ready well before the application window opens on the SARAS portal.",
+   "link": "https://saras.cbse.gov.in/",
+   "is_active": 1
+  },
+  {
+   "title": "Checklist: certificates that must be valid on the date of application",
+   "category": "Guide",
+   "publish_date": "@-10",
+   "summary": "Building safety, fire safety and water & sanitation certificates are common reasons for deficiency letters. Check validity dates before you file.",
+   "is_active": 1
+  },
+  {
+   "title": "Mandatory public disclosure — keep your school website updated",
+   "category": "Compliance",
+   "publish_date": "@-18",
+   "summary": "Affiliated schools must publish mandatory disclosure information on their website. Outdated or missing information can lead to action during reviews.",
+   "is_active": 1
+  },
+  {
+   "title": "CISCE affiliation: planning your timeline",
+   "category": "CISCE",
+   "publish_date": "@-26",
+   "summary": "CISCE affiliation involves multiple stages and visits. Starting early gives you time to close infrastructure gaps.",
+   "link": "https://cisce.org/",
+   "is_active": 1
+  },
+  {
+   "title": "Upgradation to Senior Secondary — what changes?",
+   "category": "Guide",
+   "publish_date": "@-40",
+   "summary": "Additional laboratories, qualified PGTs and subject-wise infrastructure are key requirements when upgrading.",
+   "is_active": 1
+  }
+ ],
+ "faqs": [
+  {
+   "question": "Which boards do you help with?",
+   "answer": "We primarily work on CBSE and CISCE (ICSE / ISC) affiliation, plus the State Government NOC / essentiality certificate and recognition required before board affiliation.",
+   "sort_order": 0
+  },
+  {
+   "question": "How long does CBSE affiliation take?",
+   "answer": "Typically 6–9 months from document readiness, depending on the application window, your state NOC and inspection scheduling. We share a realistic timeline after the feasibility audit.",
+   "sort_order": 1
+  },
+  {
+   "question": "Do you guarantee affiliation?",
+   "answer": "No honest consultant can guarantee a board's decision. What we guarantee is complete, verified documentation and thorough inspection preparation — which is what our high success rate comes from.",
+   "sort_order": 2
+  },
+  {
+   "question": "Can you help if our earlier application was rejected?",
+   "answer": "Yes. We review the deficiency / rejection letter, fix the root causes and help you re-apply with a stronger file.",
+   "sort_order": 3
+  },
+  {
+   "question": "Do you work outside Uttar Pradesh?",
+   "answer": "Yes, we support schools across India and coordinate with the respective State Education Departments.",
+   "sort_order": 4
+  },
+  {
+   "question": "What are your charges?",
+   "answer": "Fees depend on the service, board, level and current readiness of the school. The first consultation is free and we give a written, fixed-scope proposal.",
+   "sort_order": 5
+  }
+ ],
+ "team": [
+  {
+   "name": "Akash Sharma",
+   "designation": "Founder & Lead Consultant",
+   "bio": "Founded Akshram Educare and personally oversees every school's affiliation file — from the first consultation to the affiliation letter.",
+   "photo": "assets/img/logo-badge.png",
+   "sort_order": 0
+  },
+  {
+   "name": "Dr. Neha Bhatnagar",
+   "designation": "Head – CISCE Affiliations",
+   "bio": "Education administrator and former ICSE school head; specialises in Council inspections.",
+   "photo": "assets/img/face-f1.jpg",
+   "sort_order": 1
+  },
+  {
+   "name": "Mr. Pankaj Verma",
+   "designation": "Documentation & Legal",
+   "bio": "Handles land, society and State NOC documentation across multiple states.",
+   "photo": "assets/img/face-m4.jpg",
+   "sort_order": 2
+  }
+ ]
+}

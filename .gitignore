@@ -1,0 +1,5 @@
+config/installed.lock
+config/config.local.php
+uploads/*
+!uploads/.htaccess
+.DS_Store
