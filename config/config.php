@@ -11,6 +11,8 @@
  * ============================================================
  */
 if (is_file(__DIR__ . '/config.local.php')) require __DIR__ . '/config.local.php';
+$__h = strtolower(preg_replace('/:\d+$/', '', (string)($_SERVER['HTTP_HOST'] ?? 'localhost')));
+if (!defined('DB_NAME') && !in_array($__h, ['localhost', '127.0.0.1', '[::1]'], true) && !preg_match('/\.(localhost|test|trycloudflare\.com)$/', $__h) && is_file(__DIR__ . '/config.live.php')) require __DIR__ . '/config.live.php';
 defined('DB_HOST') || define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
 defined('DB_PORT') || define('DB_PORT', getenv('DB_PORT') ?: '3306');
 defined('DB_USER') || define('DB_USER', getenv('DB_USER') ?: 'root');
