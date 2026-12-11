@@ -21,7 +21,9 @@ function base_url($path = '')
             $base = substr($base, 0, -strlen($rel));
         }
     }
-    return $base . '/' . ltrim($path, '/');
+    $path = preg_replace('~(^|/)index\.php(?=$|[?#])~', '$1', ltrim((string)$path, '/'));
+    $path = preg_replace('~\.php(?=$|[?#])~', '', $path);
+    return $base . '/' . $path;
 }
 
 function asset($path)
