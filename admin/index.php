@@ -7,8 +7,11 @@ $total = array_sum($st);
 $k = [['Total enquiries', $total, 'bi-inbox', '#6366f1'], ['New (uncontacted)', isset($st['new']) ? $st['new'] : 0, 'bi-bell', '#ef4444'],
       ['In progress', (isset($st['proposal_sent']) ? $st['proposal_sent'] : 0) + (isset($st['in_progress']) ? $st['in_progress'] : 0), 'bi-hourglass-split', '#f59e0b'], ['Completed', isset($st['completed']) ? $st['completed'] : 0, 'bi-award', '#10b981']];
 $labels = []; $series = [];
-for ($i = 5; $i >= 0; $i--) { $m = date('Y-m', strtotime("first day of -$i month")); $labels[] = date('M', strtotime($m . '-01')); $series[] = (int)db_val("SELECT COUNT(*) FROM enquiries WHERE DATE_FORMAT(created_at,'%Y-%m')=?", [$m]); }
-$bySvc = db_all("SELECT COALESCE(service,'—') s, COUNT(*) n FROM enquiries GROUP BY service ORDER BY n DESC LIMIT 6");
+$byMonth = [];
+foreach (db_all('SELECT created_at FROM enquiries WHERE created_at >= ?', [date('Y-m-01 00:00:00', strtotime('first day of -5 month'))]) as $r) { $mk = substr((string)$r['created_at'], 0, 7); $byMonth[$mk] = (isset($byMonth[$mk]) ? $byMonth[$mk] : 0) + 1; }
+for ($i = 5; $i >= 0; $i--) { $m = date('Y-m', strtotime("first day of -$i month")); $labels[] = date('M', strtotime($m . '-01')); $series[] = isset($byMonth[$m]) ? $byMonth[$m] : 0; }
+$bySvc = [];
+foreach (db_all('SELECT service, COUNT(*) n FROM enquiries GROUP BY service ORDER BY n DESC LIMIT 6') as $r) $bySvc[] = ['s' => ($r['service'] === null || $r['service'] === '') ? '—' : $r['service'], 'n' => (int)$r['n']];
 $recent = db_all('SELECT * FROM enquiries ORDER BY id DESC LIMIT 8');
 admin_header('Dashboard', 'dashboard');
 ?>

@@ -4,6 +4,12 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 define('ROOT', dirname(__DIR__));
+set_exception_handler(function ($ex) {
+    error_log('[site] ' . get_class($ex) . ': ' . $ex->getMessage() . ' in ' . $ex->getFile() . ':' . $ex->getLine());
+    if (!headers_sent()) http_response_code(500);
+    $detail = !empty($_SESSION['admin_id']) ? htmlspecialchars(get_class($ex) . ': ' . $ex->getMessage() . ' — ' . basename($ex->getFile()) . ':' . $ex->getLine(), ENT_QUOTES, 'UTF-8') : 'Please try again in a moment.';
+    echo '<div style="font-family:system-ui;max-width:760px;margin:60px auto;padding:24px;border:1px solid #e5e7eb;border-radius:14px;background:#fff;color:#111"><h2 style="margin:0 0 8px">Something went wrong</h2><p style="margin:0;word-break:break-word">' . $detail . '</p></div>';
+});
 require ROOT . '/config/config.php';
 require ROOT . '/includes/db.php';
 require ROOT . '/includes/functions.php';
